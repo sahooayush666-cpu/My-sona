@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>My Sona</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins&family=Playfair+Display&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:linear-gradient(135deg,#ff758c,#ff7eb3);
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+
+@keyframes heartbeat{
+0%{transform:scale(1);}
+25%{transform:scale(1.02);}
+40%{transform:scale(1);}
+60%{transform:scale(1.02);}
+100%{transform:scale(1);}
+}
+
+body{
+animation:heartbeat 2s infinite;
+}
+
+.container{
+max-width:90%;
+margin:auto;
+margin-top:50px;
+padding:25px;
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(10px);
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.title{
+font-family:'Great Vibes',cursive;
+font-size:11vw;
+}
+
+h2{
+font-family:'Playfair Display',serif;
+}
+
+p{
+font-size:4.5vw;
+line-height:1.7;
+text-align:left;
+}
+
+.heart{
+font-size:18vw;
+cursor:pointer;
+}
+
+.hug{
+font-size:16vw;
+cursor:pointer;
+margin-top:20px;
+}
+
+button{
+margin-top:20px;
+padding:14px 28px;
+font-size:5vw;
+border:none;
+border-radius:30px;
+background:white;
+color:#ff4d6d;
+cursor:pointer;
+}
+
+.hidden{
+display:none;
+}
+
+.letter{
+max-height:60vh;
+overflow-y:auto;
+padding-right:10px;
+}
+
+/* sparkle */
+
+.sparkle{
+position:fixed;
+width:4px;
+height:4px;
+background:white;
+border-radius:50%;
+animation:spark 3s linear infinite;
+}
+
+@keyframes spark{
+0%{opacity:0;}
+50%{opacity:1;}
+100%{opacity:0;}
+}
+
+/* petals */
+
+.petal{
+position:fixed;
+top:-20px;
+width:14px;
+height:14px;
+background:#ff4d6d;
+border-radius:60% 40% 60% 40%;
+opacity:0.9;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+0%{transform:translateY(0) rotate(0deg);}
+100%{transform:translateY(100vh) rotate(360deg);}
+}
+
+</style>
+</head>
+
+<body>
+
+<audio id="music" loop>
+<source src="song.mp3" type="audio/mpeg">
+</audio>
+
+
+<!-- PAGE 1 -->
+
+<div id="page1" class="container">
+
+<h1 class="title">My Sona</h1>
+
+<h2>I'm Sorry</h2>
+
+<div class="heart" onclick="openLove()">❤️</div>
+
+<p style="text-align:center">Touch the heart if you want to hear my soul.</p>
+
+</div>
+
+
+<!-- PAGE 2 ROMANTIC -->
+
+<div id="page2" class="container hidden">
+
+<h2>My Love</h2>
+
+<div class="letter">
+
+<p>
+
+Sometimes I sit quietly and think about how life was before you, and honestly… it feels incomplete. The day you came into my life, I truly understood how blessed I am. Out of millions of souls in this world, destiny chose ours to meet, and for that I thank God every single day.
+
+You are that shadow of mine that never leaves me, even in the darkest moments of my life. When the world around me feels uncertain and silent, your presence becomes my light, my comfort, and my peace.
+
+You are so special to me that even if I try with all my heart, I still cannot fully express how much you truly mean to me. Some feelings are simply too deep for words… and my love for you is one of them.
+
+The truth is, I cannot even imagine a future without you. Life may go on, days may pass, but it would never feel the same. I may exist without you… but everything that makes life beautiful exists only with you.
+
+Main isiliye main hoon kyunki mere paas tum ho…
+nahi to main, main bhi nahi hoon. 🫀
+
+You came into my life like a beautiful miracle I never expected but always needed. Your smile heals the silent wounds in my heart, and your love turns my ordinary days into something magical.
+
+If life ever gives me a thousand chances, in every lifetime, in every universe, I would still choose you… again and again… without even thinking twice.
+
+Because loving you is not just a part of my life… it has become the very reason my heart beats the way it does.
+
+And every time I hold you close, it feels like the world finally becomes quiet… like my heart has found the home it was searching for all along.
+
+Heaven when I held you again 💌
+
+</p>
+
+</div>
+
+<div onclick="openSorry()">
+
+<div class="hug">🫂</div>
+
+<p style="text-align:center;font-weight:bold;background:rgba(255,255,255,0.25);padding:8px;border-radius:20px">
+Hug & Read More
+</p>
+
+</div>
+
+</div>
+
+
+<!-- PAGE 3 SORRY -->
+
+<div id="page3" class="container hidden">
+
+<h2>I'm Truly Sorry</h2>
+
+<div class="letter">
+
+<p>
+
+My Love,
+
+I know I made a mistake… and I truly want you to know that I realize it now. The moment it really hit me, something inside me broke. I felt disappointed in myself because the last thing I ever wanted was to hurt you.
+
+Honestly, I don't even know how to explain it properly. It was never something I did intentionally. You know me better than anyone, so I hope somewhere in your heart you understand that my intention was never to make you feel ignored or unimportant.
+
+The truth is, I was waiting because of the conversation we had before. I kept thinking about that and believed things were normal between us. But as the days started passing, something inside me began to feel strange.
+
+Suddenly I started feeling like something was wrong… but at the same time, another memory kept coming back to my mind again and again — the day of my exam, when you came to me and prayed to God for me. That moment meant so much to me that I couldn't even imagine you being upset with me.
+
+But when more days passed… and night after night went by… and even after the exams were over there was still no message from you… and that day when we crossed paths at college and there was no expression in your eyes… that's when doubt slowly started growing inside me.
+
+And after that, I completely fell apart.
+
+My mind got trapped in overthinking, stress, and confusion. Questions kept repeating in my head — “Why didn't she message? What happened? Did I do something wrong?” I know you understand how that kind of overthinking feels.
+
+At that moment, I wasn't able to think clearly. Everything felt heavy in my mind. Do you really think I would ever step back from putting effort for you? Never. Not even for a second.
+
+But every thought, every moment, every doubt kept trapping my mind, and I failed to understand what was actually happening. That is my mistake… and I accept it.
+
+Because the truth is, you know me… you know my heart… and maybe all it needed was just one small message from you.
+
+Later, when I remembered our messages from that night — the one from your brother's phone — that's when something finally hit me. I realized that maybe the mistake was mine.
+
+Before that moment, I honestly thought you had decided something by your own choice and that I should just stay quiet because of what we had agreed. But when everything happened the way it did, my mind was already too stressed and broken to think properly.
+
+Being away from you, the silence, the overthinking… everything together made me lose clarity.
+
+And I am truly sorry for that.
+
+I am really, really sorry.
+
+Yaar please… mujhe maaf kar do.
+Sach me… tumhare saamne main kuch bhi nahi hoon.
+Tum mujhe sabse zyada jaanti ho.
+
+Please forgive me, my woman. 🫀🫠🫴🏻
+
+</p>
+
+</div>
+
+<button onclick="forgive()">Forgive Me ❤️</button>
+
+</div>
+
+
+<script>
+
+document.body.addEventListener("click",function(){
+document.getElementById("music").play();
+},{once:true});
+
+function openLove(){
+page1.style.display="none";
+page2.style.display="block";
+}
+
+function openSorry(){
+page2.style.display="none";
+page3.style.display="block";
+startPetals();
+}
+
+function forgive(){
+alert("love uh women ❤\nAb unblock kardo 😭💌");
+}
+
+setInterval(function(){
+
+let s=document.createElement("div");
+
+s.className="sparkle";
+
+s.style.left=Math.random()*100+"vw";
+
+s.style.top=Math.random()*100+"vh";
+
+document.body.appendChild(s);
+
+setTimeout(()=>{s.remove();},3000);
+
+},200);
+
+function startPetals(){
+
+setInterval(function(){
+
+let p=document.createElement("div");
+
+p.className="petal";
+
+p.style.left=Math.random()*100+"vw";
+
+p.style.animationDuration=(Math.random()*4+3)+"s";
+
+document.body.appendChild(p);
+
+setTimeout(()=>{p.remove();},7000);
+
+},300);
+
+}
+
+</script>
+
+</body>
+</html>
